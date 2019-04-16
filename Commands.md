@@ -47,9 +47,36 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
 ## /zone flags
-This Command will give you a list with all flags.  
+This command will give you a list with all flags.  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
 ## /zone blockList
 Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
+
+**Adding a blocklist:** `/zone blocklist add equip|build _YourBlockList_`
+
+**Adding a item to your blocklist:** `/zone blocklist addItem equip|build _YourBlockList_ _YourItemID_`
+
+**Listing information of your blocklist:** `/zone blocklist list equip|build _YourBlockList_`
+
+**Removing a blocklist:** `/zone blocklist remove equip|build _YourBlockList_`
+
+**Adding a item from your blocklist:** `/zone blocklist removeItem equip|build _YourBlockList_ _YourItemID_`
+
+## /zone inzone
+This command will give you a list with all zones you are currently in.
+
+## /zone getpos
+This command will give you the position of yourself or another player.
+Parameters: `<playername>`
+
+**Getting your own position:** `/zone getpos`
+
+**Getting the position of another player:** `/zone getpos _PlayerName_`
+
+## /zone tp node
+This command will tp you to the specified node.
+Parameters: `<zonename> <node>`
+
+**Teleporting to a node:** `/zone tp node _YourZoneName_ _NodeNumber_`
