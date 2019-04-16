@@ -31,5 +31,5 @@ Now that you created a new BlockList you can add items to it by using `/zone blo
 You can remove it again with `/zone blocklist removeitem equip|build _YourBlockList_ _YourItemID_`.
 
 After you crated your BlockList and added item(s) to it you have to apply it to a zone in order to get the noItemEquip or noBuild flag to use it.  
-Use `/zone add block _YourZoneName_ equip|build _YourBlockList_`.
+Use `/zone add block _YourZoneName_ equip|build _YourBlockList_`.  
 You can remove it again with `/zone remove block _YourZoneName_ equip|build _YourBlockList_`.
