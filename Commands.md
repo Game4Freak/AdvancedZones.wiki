@@ -13,7 +13,7 @@ A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZo
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
-More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
+More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
 ## /zone remove
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
@@ -29,4 +29,4 @@ A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZo
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
 **Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
-More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
+More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
