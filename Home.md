@@ -15,6 +15,7 @@ You can get the plugin here:
 Simply put the plugin into your **_YourServerName_\Rocket\Plugins** folder.  
 Now `start / restart` your server or use `/rocket reload`.  
 Once the plugin is loaded you can use `/zone help` to get a full list with all commands and parameters.
+Only use commands to configure the plugin not the config itself.
 
 ---
 
