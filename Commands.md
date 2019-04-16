@@ -79,4 +79,4 @@ Parameters: `<playername>`
 This command will tp you to the specified node.
 Parameters: `<zonename> <node>`
 
-**Teleporting to a node:** `/zone tp node _YourZoneName_ _NodeNumber_`
+**Teleporting to a node:** `/zone tp node _YourZoneName_ _YourNodeNum_`
