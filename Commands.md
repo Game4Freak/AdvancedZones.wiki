@@ -13,6 +13,7 @@ Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|lea
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
 **Adding a blocklist to your zone:** `/zone add block _YourZoneName_ equip|build _YourBlockList_`  
+You first need to create a blocklist or use one of the default ones.  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
