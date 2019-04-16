@@ -17,3 +17,4 @@ Once the plugin is loaded you can use `/zone help` to get a full list with all c
 ## Commands
 Use `/zone help` to get a full list with all commands and parameters.
 ### /zone add
+The parameters are: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
