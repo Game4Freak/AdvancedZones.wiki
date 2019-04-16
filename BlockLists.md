@@ -5,9 +5,10 @@ BlockLists are lists with one or multiple IDs that can be used to block the spec
 
 The system is very complex but allows you to fulfill your needs.
 
-## Basics
+## Use
+
 Use `/zone blocklist add equip|build _YourBlockList_` to add a BlockList to either the equip BlockLists or the build BlockLists.  
 You can remove it again with `/zone blocklist remove equip|build _YourBlockList_`.
 
-Now that you created a new BlockLost you can add items to it by using `/zone blocklist additem equip|build _YourBlockList_ _YourItemID_`.
+Now that you created a new BlockLost you can add items to it by using `/zone blocklist additem equip|build _YourBlockList_ _YourItemID_`.  
 You can remove it again with `/zone blocklist removeitem equip|build _YourBlockList_ _YourItemID_`.
