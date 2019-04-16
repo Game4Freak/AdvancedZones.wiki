@@ -5,6 +5,10 @@ AdvancedZones is a advanced and more complex plugin than others. It gives you mu
 
 ---
 
+Wiki for plugin version: 0.5.0.0
+
+---
+
 ## Getting started
 You can get the plugin here:
 [Rocketmod Harbor](https://harbor.rocketmod.net/plugins/advancedzones/)  
