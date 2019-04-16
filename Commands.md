@@ -1,6 +1,5 @@
-## Commands
 Use `/zone help` to get a full list with all commands and parameters.
-### /zone add
+## /zone add
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
 
 **Adding a zone:** `/zone add zone _YourZoneName_`
@@ -16,7 +15,7 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
-### /zone add
+## /zone add
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
 
 **Adding a zone:** `/zone add zone _YourZoneName_`
