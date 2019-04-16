@@ -5,7 +5,7 @@ AdvancedZones is a advanced and more complex plugin than others. It gives you mu
 
 ---
 
-Wiki for plugin version: 0.5.0.0
+Wiki is matching the plugin version: 0.5.0.0
 
 ---
 
