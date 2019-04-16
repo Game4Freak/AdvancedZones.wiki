@@ -32,7 +32,8 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 ---
 
 ## Functionality
-The nodes are used to determine the shape of the zone.
+The nodes are used to determine the shape of the zone.  
+This means you can have a zone in every shape and size you want (even a unicorn).
 Once 3 nodes are added the zone the plugin can identify a area and the zone is ready to be used.
 <p align="center">
 <img src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZone_Diagram_1.png">
