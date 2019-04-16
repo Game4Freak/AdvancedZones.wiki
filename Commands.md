@@ -47,8 +47,9 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
 ## /zone flags
-This Command will give you a list with all flags.
+This Command will give you a list with all flags.  
+A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
 ## /zone blockList
+Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
-Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`
