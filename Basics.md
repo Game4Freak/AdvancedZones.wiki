@@ -16,3 +16,4 @@ Once the plugin is loaded you can use `/zone help` to get a full list with all c
 
 ## Commands
 Use `/zone help` to get a full list with all commands and parameters.
+### /zone add
