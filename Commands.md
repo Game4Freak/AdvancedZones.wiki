@@ -1,4 +1,7 @@
 Use `/zone help` to get a full list with all commands and parameters.
+
+---
+
 ## /zone add
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
 
@@ -14,6 +17,8 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
+
+---
 
 ## /zone remove
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
@@ -31,6 +36,8 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 **Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
+---
+
 ## /zone list
 Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 
@@ -46,9 +53,13 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
+---
+
 ## /zone flags
 This command will give you a list with all flags.  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
+
+---
 
 ## /zone blockList
 Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`  
@@ -64,8 +75,12 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 
 **Adding a item from your blocklist:** `/zone blocklist removeItem equip|build _YourBlockList_ _YourItemID_`
 
+---
+
 ## /zone inzone
 This command will give you a list with all zones you are currently in.
+
+---
 
 ## /zone getpos
 This command will give you the position of yourself or another player.
@@ -74,6 +89,8 @@ Parameters: `<playername>`
 **Getting your own position:** `/zone getpos`
 
 **Getting the position of another player:** `/zone getpos _PlayerName_`
+
+---
 
 ## /zone tp node
 This command will tp you to the specified node.
