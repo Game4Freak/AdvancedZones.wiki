@@ -20,5 +20,7 @@ Use `/zone help` to get a full list with all commands and parameters.
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
 
 **Adding a zone:** `/zone add zone _YourZoneName_`
+
 **Adding a node to your zone:** `/zone add node _YourZoneName_`
+
 **Adding a flag to your zone:** `/zone add flag _YourZoneName_ _flag_`
