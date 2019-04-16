@@ -15,18 +15,18 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
-## /zone add
+## /zone remove
 Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
 
-**Adding a zone:** `/zone add zone _YourZoneName_`
+**Removing a zone:** `/zone remove zone _YourZoneName_`
 
-**Adding a node to your zone:** `/zone add node _YourZoneName_`
+**Removing a node from your zone:** `/zone remove node _YourZoneName_ _YourNodeNum_`
 
-**Adding a flag to your zone:** `/zone add flag _YourZoneName_ _YourFlag_`  
+**Removing a flag from your zone:** `/zone remove flag _YourZoneName_ _YourFlag_`  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
-**Adding a blocklist to your zone:** `/zone add block _YourZoneName_ equip|build _YourBlockList_`  
+**Removing a blocklist from your zone:** `/zone remove block _YourZoneName_ equip|build _YourBlockList_`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
-**Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
+**Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
