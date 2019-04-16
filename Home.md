@@ -1,1 +1,1 @@
-![](https://harbor.rocketmod.net/wp-content/uploads/AdvancedZones_Logo-1.png)
+![](https://harbor.rocketmod.net/wp-content/uploads/AdvancedZones_Logo-1.png =250x250)
