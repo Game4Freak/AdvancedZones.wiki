@@ -12,7 +12,7 @@ Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|lea
 **Adding a flag to your zone:** `/zone add flag _YourZoneName_ _YourFlag_`  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
-**Adding a blocklist to your zone:** `/zone add block _YourZoneName_ equip|build _YourBlockList_`  
+**Adding a Blocklist to your zone:** `/zone add block _YourZoneName_ equip|build _YourBlockList_`  
 You first need to create a BlockList or use one of the default ones.  
 More information about BlockLists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
@@ -31,7 +31,7 @@ Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|lea
 **Removing a flag from your zone:** `/zone remove flag _YourZoneName_ _YourFlag_`  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
 
-**Removing a blocklist from your zone:** `/zone remove block _YourZoneName_ equip|build _YourBlockList_`  
+**Removing a Blocklist from your zone:** `/zone remove block _YourZoneName_ equip|build _YourBlockList_`  
 More information about BlockLists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
 **Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
@@ -50,7 +50,7 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 
 **Listing all flags of your zone:** `/zone list flags _YourZoneName_`
 
-**Listing all blocklists of your zone:** `/zone list blocklists _YourZoneName_`
+**Listing all BlockLists of your zone:** `/zone list blocklists _YourZoneName_`
 
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
@@ -64,17 +64,17 @@ A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZo
 
 ## /zone blockList
 Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`  
-More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
+More information about BlockLists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 
-**Adding a blocklist:** `/zone blocklist add equip|build _YourBlockList_`
+**Adding a BlockList:** `/zone blocklist add equip|build _YourBlockList_`
 
-**Adding a item to your blocklist:** `/zone blocklist addItem equip|build _YourBlockList_ _YourItemID_`
+**Adding a item to your BlockList:** `/zone blocklist addItem equip|build _YourBlockList_ _YourItemID_`
 
-**Listing information of your blocklist:** `/zone blocklist list equip|build _YourBlockList_`
+**Listing information of your BlockList:** `/zone blocklist list equip|build _YourBlockList_`
 
-**Removing a blocklist:** `/zone blocklist remove equip|build _YourBlockList_`
+**Removing a BlockList:** `/zone blocklist remove equip|build _YourBlockList_`
 
-**Adding a item from your blocklist:** `/zone blocklist removeItem equip|build _YourBlockList_ _YourItemID_`
+**Adding a item from your BlockList:** `/zone blocklist removeItem equip|build _YourBlockList_ _YourItemID_`
 
 ---
 
