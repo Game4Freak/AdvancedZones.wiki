@@ -34,24 +34,24 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 ## Permissions
 **Note:** The standart **/admin** group has **all possible permissions** including the **override permissions**
 
-advancedzones        -- for the command
+**advancedzones**        -- for the command
 
-advancedzones.override.playerdamage      -- for ignoring the noPlayerDamage flag
+**advancedzones.override.playerdamage**      -- for ignoring the noPlayerDamage flag
 
-advancedzones.override.damage      -- for ignoring the noDamage flag
+**advancedzones.override.damage**      -- for ignoring the noDamage flag
 
-advancedzones.override.build      -- for ignoring the noBuild flag
+**advancedzones.override.build**      -- for ignoring the noBuild flag
 
-advancedzones.override.lockpick      -- for ignoring the noLockpick flag
+**advancedzones.override.lockpick**      -- for ignoring the noLockpick flag
 
-advancedzones.override.vehicledamage      -- for ignoring the noVehicleDamage flag
+**advancedzones.override.vehicledamage**      -- for ignoring the noVehicleDamage flag
 
-advancedzones.override.tiredamage      -- for ignoring the noTireDamage flag
+**advancedzones.override.tiredamage**      -- for ignoring the noTireDamage flag
 
-advancedzones.override.equip      -- for ignoring the noItemEquip flag
+**advancedzones.override.equip**      -- for ignoring the noItemEquip flag
 
-advancedzones.override.noenter      -- for ignoring the noEnter flag
+**advancedzones.override.noenter**      -- for ignoring the noEnter flag
 
-advancedzones.override.noleave      -- for ignoring the noLeave flag
+**advancedzones.override.noleave**      -- for ignoring the noLeave flag
 
-You can add .<zonename> to every permision to allow override for a specific zone.
+You can add **.<zonename>** to every **permission** to allow override for a **specific zone**.
