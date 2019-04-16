@@ -17,5 +17,12 @@ Once the plugin is loaded you can use `/zone help` to get a full list with all c
 ## Basics
 Create your own zone and add a flag to it:
 
-`/zone add zone MyFirstZone`
+`/zone add zone MyFirstZone`  
+You added a zone to the server.
 
+`/zone add node MyFirstZone`  
+You added a node to the zone.
+You need to add at least 3 nodes to a zone for it to get ready.
+
+`/zone add flag noDamage`
+You added a flag to the zone.
