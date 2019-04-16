@@ -28,3 +28,8 @@ _You need to add at least 3 nodes to a zone for it to get ready._
 _You added a flag to the zone._
 
 All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Commands)
+
+---
+
+## Permissions
+**Note:** The standart **/admin** group has **all possible permissions** including the **override permissionsadvancedzones**        -- for the commandadvancedzones.override.playerdamage      -- for ignoring the noPlayerDamage flagadvancedzones.override.damage      -- for ignoring the noDamage flagadvancedzones.override.build      -- for ignoring the noBuild flagadvancedzones.override.lockpick      -- for ignoring the noLockpick flagadvancedzones.override.vehicledamage      -- for ignoring the noVehicleDamage flagadvancedzones.override.tiredamage      -- for ignoring the noTireDamage flagadvancedzones.override.equip      -- for ignoring the noItemEquip flagYou can add .<zonename> to every permision to allow override for a specific zone.
