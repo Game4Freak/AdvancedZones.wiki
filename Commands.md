@@ -50,4 +50,5 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 This Command will give you a list with all flags.
 
 ## /zone blockList
+More information about blocklists can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/BlockLists)
 Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`
