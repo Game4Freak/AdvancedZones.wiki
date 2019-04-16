@@ -13,10 +13,12 @@ No damage on vehicles.
 No lockpick on vehicles.
 
 ## noBuild
-No placing of  specific buildables.
+No placing of  specific buildables.  
+A BlockList is needed for this flag to work.
 
 ## noItemEquip
-No equiping of specific items.
+No equiping of specific items.  
+A BlockList is needed for this flag to work.
 
 ## noTireDamage
 No damage on tires.
