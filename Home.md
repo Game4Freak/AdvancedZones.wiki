@@ -8,4 +8,5 @@ AdvancedZones is a advanced and more complex plugin than others. It gives you mu
 ## Getting started
 You can get the plugin here:
 [Rocketmod Harbor](https://harbor.rocketmod.net/plugins/advancedzones/)
+Simply put the plugin into your **_YourServerName_\Rocket\Plugins** folder.
 
