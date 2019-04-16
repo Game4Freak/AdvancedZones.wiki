@@ -21,7 +21,7 @@ Create your own zone and add a flag to it:
 _You added a zone to the server._
 
 `/zone add node MyFirstZone`  
-_You added a node to the zone.  _
+_You added a node to the zone._  
 _You need to add at least 3 nodes to a zone for it to get ready._
 
 `/zone add flag noDamage`  
