@@ -23,5 +23,7 @@ Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|lea
 
 **Adding a node to your zone:** `/zone add node _YourZoneName_`
 
-**Adding a flag to your zone:** `/zone add flag _YourZoneName_ _flag_`  
+**Adding a flag to your zone:** `/zone add flag _YourZoneName_ _YourFlag_`  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
+
+**Adding a blockList to your zone:** `/zone add block _YourZoneName_ equip|build _YourBlockList_`
