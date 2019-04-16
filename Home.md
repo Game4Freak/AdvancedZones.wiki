@@ -68,4 +68,4 @@ Once 3 nodes are added the zone the plugin can identify a area and the zone is r
 
 **advancedzones.override.noleave**      -- for ignoring the noLeave flag
 
-You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.`
+You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.
