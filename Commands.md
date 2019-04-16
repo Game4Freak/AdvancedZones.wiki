@@ -30,3 +30,18 @@ More information about blocklists can be found [here](https://github.com/Game4Fr
 
 **Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
+
+## /zone list
+Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
+
+**Listing all zones:** `/zone list zones`
+
+**Listing information of your zone:** `/zone list zone _YourZoneName_`
+
+**Listing all nodes of your zone:** `/zone list nodes _YourZoneName_`
+
+**Listing all flags of your zone:** `/zone list flags _YourZoneName_`
+
+**Listing all blocklists of your zone:** `/zone list blocklists _YourZoneName_`
+
+**Listing all groups of your zone:** `/zone list groups _YourZoneName_`
