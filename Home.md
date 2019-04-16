@@ -32,6 +32,9 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 ---
 
 ## Functionality
+<p align="center">
+<img width="190" height="190" src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZone_Diagram_1.png">
+</p>
 
 ---
 
