@@ -26,3 +26,5 @@ _You need to add at least 3 nodes to a zone for it to get ready._
 
 `/zone add flag noDamage`  
 _You added a flag to the zone._
+
+All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Commands)
