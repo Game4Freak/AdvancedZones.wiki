@@ -54,4 +54,8 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 
 **advancedzones.override.noleave**      -- for ignoring the noLeave flag
 
-You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.
+You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.`
+
+---
+
+## Functionality
