@@ -31,6 +31,10 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 
 ---
 
+## Functionality
+
+---
+
 ## Permissions
 **Note:** The standart **/admin** group has **all possible permissions** including the **override permissions**
 
@@ -55,7 +59,3 @@ All commands can be found [here](https://github.com/Game4Freak/AdvancedZones/wik
 **advancedzones.override.noleave**      -- for ignoring the noLeave flag
 
 You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.`
-
----
-
-## Functionality
