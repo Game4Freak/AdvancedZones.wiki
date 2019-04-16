@@ -47,6 +47,7 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
 ## /zone flags
-This Command will give you a list with all flags-
+This Command will give you a list with all flags.
 
 ## /zone blockList
+Parameters: `<add|remove|list|addItem|removeItem> <equip|build> <blockList> <itemID>`
