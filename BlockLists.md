@@ -13,7 +13,8 @@ The naming of your BlockLists is important because you can get extra functionali
 If your BlockList is named _**ALL**_ it will tell the plugin to block every ID.
 
 If your BlockList's name contains the word _**ignore**_ it will tell the plugin to allow this IDs even if they are blocked with another list.  
-Example: If you add a **ALL** BlockList to your zone it will block every ID. But if you add a **ignore* BlockList with the ID of a Eaglefire it will allow you to use the Eaglefire even if the **ALL** might block it.  
+
+**Example:** If you add a **ALL** BlockList to your zone it will block every ID. But if you add a **ignore* BlockList with the ID of a Eaglefire it will allow you to use the Eaglefire even if the **ALL** might block it.  
 It works like **ignore** beats **block**.
 
 
