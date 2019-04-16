@@ -5,7 +5,13 @@ BlockLists are lists with one or multiple IDs that can be used to block the spec
 
 The system is very complex but allows you to fulfill your needs.
 
+---
+
 ## Naming
+The naming of your BlockLists is important because you can get extra functionality with it.  
+
+
+---
 
 ## Usage
 
