@@ -3,7 +3,7 @@ Use `/zone help` to get a full list with all commands and parameters.
 ---
 
 ## /zone add
-Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
+Parameters: `<zone|node|flag|block|group|message> <zonename> <flag|equip|build|enter|leave> <blockList|message|add|remove> <group>`
 
 **Adding a zone:** `/zone add zone _YourZoneName_`
 
@@ -18,6 +18,8 @@ More information about BlockLists can be found [here](https://github.com/Game4Fr
 
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
+
+**Adding a message to your zone:** `/zone add message _YourZoneName_ enter|leave _YourMessage_`  
 
 ---
 
@@ -37,6 +39,8 @@ More information about BlockLists can be found [here](https://github.com/Game4Fr
 **Removing a group from your zone:** `/zone remove group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
+**Removing a message from your zone:** `/zone remove message _YourZoneName_ enter|leave _YourMessageIndex_`
+
 ---
 
 ## /zone list
@@ -53,6 +57,8 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 **Listing all BlockLists of your zone:** `/zone list blocklists _YourZoneName_`
 
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
+
+**Listing all messages of your zone:** `/zone list messages _YourZoneName_`
 
 ---
 
