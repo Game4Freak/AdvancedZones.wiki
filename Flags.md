@@ -46,3 +46,9 @@ Group added on leaving the zone.
 
 ## leaveRemoveGroup
 Group removed on leaving the zone.
+
+## noZombie
+No zombies
+
+## infiniteGenerator
+Infinitely running generators
