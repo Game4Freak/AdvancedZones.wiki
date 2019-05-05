@@ -21,37 +21,7 @@ There are 2 event right now.
 
 ---
 
-## Functionality
-The nodes are used to determine the shape of the zone.  
-This means you can have a zone in every shape and size you want (even a unicorn).  
-Once 3 nodes are added the zone the plugin can identify a area and the zone is ready to be used.
-<p align="center">
-<img src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZone_Diagram_1.png">
-</p>
+## Functions
+You can use the function **addCustomFlag(string flagName, int flagID, string flagDescription)** to add your own flag
 
----
-
-## Permissions
-**Note:** The standart **/admin** group has **all possible permissions** including the **override permissions**
-
-**advancedzones**        -- for the command
-
-**advancedzones.override.playerdamage**      -- for ignoring the noPlayerDamage flag
-
-**advancedzones.override.damage**      -- for ignoring the noDamage flag
-
-**advancedzones.override.build**      -- for ignoring the noBuild flag
-
-**advancedzones.override.lockpick**      -- for ignoring the noLockpick flag
-
-**advancedzones.override.vehicledamage**      -- for ignoring the noVehicleDamage flag
-
-**advancedzones.override.tiredamage**      -- for ignoring the noTireDamage flag
-
-**advancedzones.override.equip**      -- for ignoring the noItemEquip flag
-
-**advancedzones.override.noenter**      -- for ignoring the noEnter flag
-
-**advancedzones.override.noleave**      -- for ignoring the noLeave flag
-
-You can add `.<zonename>` to every **permission** to allow override for a **specific zone**.
+You can get Parameters of a zone with Zone.getParameters()
