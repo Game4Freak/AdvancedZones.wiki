@@ -53,6 +53,15 @@ More information about groups can be found [here](https://github.com/Game4Freak/
 
 ---
 
+## /zone replace
+Parameters: <zone|node> <zonename> <newzonename|node>
+
+**Replacing the name of your zone:** `/zone replace zone _YourZoneName_ _YourNewZoneName_`
+
+**Replacing a node of your zone:** `/zone replace node _YourZoneName_ _YourNodeNumber_`
+
+---
+
 ## /zone list
 Parameters: `<zone|zones|nodes|flags|blocklists|groups|parameters|heightnodes> <zonename>`
 
