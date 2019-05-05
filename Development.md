@@ -1,4 +1,4 @@
-<img width="190" height="190" align="left" src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZones_Logo-1.png">
+<img width="190" height="190" align="left" src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZones_Diagram_1.png">
 
 ## **AdvancedZones Development**
 AdvancedZones is a advanced and more complex plugin than others. It gives you much more possibilities and freedom in doing what you want. You can create Zones in every possible shape and size. Each zone can be customized for itself.
@@ -16,12 +16,20 @@ Put the AdvancedZones.dll in your lib folder and add it as library to the projec
 
 ## Events
 There are 2 event right now.  
-**onZoneEnter(UnturnedPlayer player, Zone zone, Vector3 lastPos)**  
-**onZoneLeave(UnturnedPlayer player, Zone zone, Vector3 lastPos)**
+`onZoneEnter(UnturnedPlayer player, Zone zone, Vector3 lastPos)`  
+`onZoneLeave(UnturnedPlayer player, Zone zone, Vector3 lastPos)`
 
 ---
 
 ## Functions
-You can use the function **addCustomFlag(string flagName, int flagID, string flagDescription)** to add your own flag
+You can use the function `addCustomFlag(string flagName, int flagID, string flagDescription)` to add your own flag.
 
-You can get Parameters of a zone with Zone.getParameters()
+You can get Parameters of a zone with `Zone.getParameters()`.
+
+You can get Zones with:  
+`playerInZoneType(UnturnedPlayer player, string type)` type is the flag
+`getPositionZones(Vector3 position)`
+`transformInZoneType(Transform transform, string type)` type is the flag
+`getZoneByName(string zoneName)`
+
+You check if a player is in a zone with `playerInAZone(UnturnedPlayer player)`.
