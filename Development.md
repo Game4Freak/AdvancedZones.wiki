@@ -33,3 +33,9 @@ You can get Zones with:
 `getZoneByName(string zoneName)`
 
 You check if a player is in a zone with `playerInAZone(UnturnedPlayer player)`.
+
+---
+
+## More Information
+For more information ask me on Discord --> Game4Freak#9591  
+or on Steam --> [Game4Freak](https://steamcommunity.com/id/Game4Freak/)
