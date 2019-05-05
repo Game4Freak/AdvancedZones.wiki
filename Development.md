@@ -15,8 +15,8 @@ Put the AdvancedZones.dll in your lib folder and add it as library to the projec
 ---
 
 ## Events
-There are 2 event right now.
-**onZoneEnter(UnturnedPlayer player, Zone zone, Vector3 lastPos)**
+There are 2 event right now.  
+**onZoneEnter(UnturnedPlayer player, Zone zone, Vector3 lastPos)**  
 **onZoneLeave(UnturnedPlayer player, Zone zone, Vector3 lastPos)**
 
 ---
