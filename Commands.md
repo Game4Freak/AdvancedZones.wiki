@@ -109,11 +109,11 @@ More information about BlockLists can be found [here](https://github.com/Game4Fr
 
 ## /zone visualize or /zone show
 This command will visualize the Zone and help you see the boundaries.  
-Parameters: `<nodes|border> <zonename> <on|off>
+Parameters: `<nodes|border> <zonename> <on|off> <space>
 
-**Visualizing the nodes of your zone:** `/zone visualize nodes _YourZoneName_ <on|off>`
+**Visualizing the nodes of your zone:** `/zone visualize nodes _YourZoneName_ <on|off> _YourSpaceNumber_`
 
-**Visualizing the border of your zone:** `/zone visualize border _YourZoneName_ <on|off>`
+**Visualizing the border of your zone:** `/zone visualize border _YourZoneName_ <on|off> _YourSpaceNumber_`
 
 ---
 
