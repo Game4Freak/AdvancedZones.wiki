@@ -33,7 +33,7 @@ Parameters: `<zone|node|flag|block|group|parameter|heightnode> <zonename> <flag|
 
 **Removing a zone:** `/zone remove zone _YourZoneName_`
 
-**Removing a node from your zone:** `/zone remove node _YourZoneName_ _YourNodeNum_`
+**Removing a node from your zone:** `/zone remove node _YourZoneName_ _YourNodeNumber_`
 
 **Removing a flag from your zone:** `/zone remove flag _YourZoneName_ _YourFlag_`  
 A list of all flags can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Flags)
