@@ -27,9 +27,9 @@ You can use the function `addCustomFlag(string flagName, int flagID, string flag
 You can get Parameters of a zone with `Zone.getParameters()`.
 
 You can get Zones with:  
-`playerInZoneType(UnturnedPlayer player, string type)` type is the flag
-`getPositionZones(Vector3 position)`
-`transformInZoneType(Transform transform, string type)` type is the flag
+`playerInZoneType(UnturnedPlayer player, string type)` type is the flag  
+`getPositionZones(Vector3 position)`  
+`transformInZoneType(Transform transform, string type)` type is the flag  
 `getZoneByName(string zoneName)`
 
 You check if a player is in a zone with `playerInAZone(UnturnedPlayer player)`.
