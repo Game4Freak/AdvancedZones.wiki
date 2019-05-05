@@ -3,7 +3,7 @@ Use `/zone help` to get a full list with all commands and parameters.
 ---
 
 ## /zone add
-Parameters: `<zone|node|flag|block|group|message> <zonename> <flag|equip|build|enter|leave> <blockList|message|add|remove> <group>`
+Parameters: `<zone|node|flag|block|group|message|parameter|heightnode> <zonename> <flag|equip|build|enter|leave|parameter|isUpper> <blockList|message|add|remove|values|heightoffset> <group>`
 
 **Adding a zone:** `/zone add zone _YourZoneName_`
 
@@ -19,12 +19,17 @@ More information about BlockLists can be found [here](https://github.com/Game4Fr
 **Adding a group to your zone:** `/zone add group _YourZoneName_ enter|leave add|remove _YourGroup_`  
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/Groups)
 
-**Adding a message to your zone:** `/zone add message _YourZoneName_ enter|leave _YourMessage_`  
+**Adding a message to your zone:** `/zone add message _YourZoneName_ enter|leave _YourMessage_`
+
+**Adding a parameter to your zone:** `/zone add parameter _YourZoneName_ _YourParameter_ _Value1_ _Value2_ ...`
+
+**Setting a heightNode on your zone:** `/zone add heightnode _YourZoneName_ isUpper(true or false) _HeightOffset_`  
+More information about heightNodes can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/HeightNodes) 
 
 ---
 
 ## /zone remove
-Parameters: `<zone|node|flag|block|group> <zonename> <flag|equip|build|enter|leave> <blockList|add|remove> <group>`
+Parameters: `<zone|node|flag|block|group|parameter|heightnode> <zonename> <flag|equip|build|enter|leave|parameter|isUpper> <blockList|add|remove> <group>`
 
 **Removing a zone:** `/zone remove zone _YourZoneName_`
 
@@ -41,10 +46,15 @@ More information about groups can be found [here](https://github.com/Game4Freak/
 
 **Removing a message from your zone:** `/zone remove message _YourZoneName_ enter|leave _YourMessageIndex_`
 
+**Removing a parameter from your zone:** `/zone remove parameter _YourZoneName_ _YourParameter_`
+
+**Removing a heightNode from your zone:** `/zone remove heightNode _YourZoneName_ isUpper(true or false)`
+More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/HeightNodes)
+
 ---
 
 ## /zone list
-Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
+Parameters: `<zone|zones|nodes|flags|blocklists|groups|parameters|heightnodes> <zonename>`
 
 **Listing all zones:** `/zone list zones`
 
@@ -59,6 +69,10 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups> <zonename>`
 **Listing all groups of your zone:** `/zone list groups _YourZoneName_`
 
 **Listing all messages of your zone:** `/zone list messages _YourZoneName_`
+
+**Listing all parameters of your zone:** `/zone list parameters _YourZoneName_`
+
+**Listing all heightNodes of your zone:** `/zone list heightNodes _YourZoneName`
 
 ---
 
@@ -81,6 +95,16 @@ More information about BlockLists can be found [here](https://github.com/Game4Fr
 **Removing a BlockList:** `/zone blocklist remove equip|build _YourBlockList_`
 
 **Adding a item from your BlockList:** `/zone blocklist removeItem equip|build _YourBlockList_ _YourItemID_`
+
+---
+
+## /zone visualize or /zone show
+This command will visualize the Zone and help you see the boundaries.  
+Parameters: `<nodes|border> <zonename> <on|off>
+
+**Visualizing the nodes of your zone:** `/zone visualize nodes _YourZoneName_ <on|off>`
+
+**Visualizing the border of your zone:** `/zone visualize border _YourZoneName_ <on|off>`
 
 ---
 
