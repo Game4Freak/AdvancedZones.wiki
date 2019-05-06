@@ -30,7 +30,7 @@ You can get Zones with:
 `getPositionZones(Vector3 position)`   
 `getZoneByName(string zoneName)`
 
-You check if a player is in a zone with:  
+You check if a player or something else is in a zone with:  
 `playerInAZone(UnturnedPlayer player)`.  
 `playerInZoneType(UnturnedPlayer player, string type)` type is the flag  
 `transformInZoneType(Transform transform, string type)` type is the flag 
