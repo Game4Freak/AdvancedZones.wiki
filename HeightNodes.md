@@ -9,7 +9,7 @@ If a zone has **2 HeightNodes** its limited to the area between both.
 
 ---
 
-##Examples
+## Examples
 
 If your zone has **1 HeightNode** wich is set as the lower one, the limit of your zone is the position of that HeightNode or higher.  
 If your zone has **! HeightNode** wich is set as the upper one, the limit of your zone is the position of that HeightNode or lower.
