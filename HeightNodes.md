@@ -18,12 +18,8 @@ If your zone has **! HeightNode** wich is set as the upper one, the limit of you
 
 ## Usage
 
-Use `/zone add heightnode _YourZoneName_ isUpper(true or false) _YourHeightOffset_` to add a BlockList to either the equip BlockLists or the build BlockLists.  
-You can remove it again with `/zone blocklist remove equip|build _YourBlockList_`.
+Use `/zone add heightnode _YourZoneName_ isUpper(true or false) _YourHeightOffset_` to set a HeightNode of your zone.  
+For **isUpper** you use **true** if it is the **upper HeightNode** of your zone or **false** if it is the **lower HeightNode** of your zone.  
+For **_YourHeightOffset_** you can use a **negative** or **positive number**. That number will set the HeightNode with a **Offset** of **your position**
 
-Now that you created a new BlockList you can add items to it by using `/zone blocklist additem equip|build _YourBlockList_ _YourItemID_`.  
-You can remove it again with `/zone blocklist removeitem equip|build _YourBlockList_ _YourItemID_`.
-
-After you crated your BlockList and added item(s) to it **you have to apply it to a zone** in order to get the noItemEquip or noBuild flag to use it.  
-Use `/zone add block _YourZoneName_ equip|build _YourBlockList_`.  
-You can remove it again with `/zone remove block _YourZoneName_ equip|build _YourBlockList_`.
+You can remove it again with `/zone remove heightnode _YourZoneName_ isUpper(true or false)`.
