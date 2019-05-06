@@ -18,7 +18,7 @@ If your zone has **! HeightNode** wich is set as the upper one, the limit of you
 
 ## Usage
 
-Use `/zone blocklist add equip|build _YourBlockList_` to add a BlockList to either the equip BlockLists or the build BlockLists.  
+Use `/zone add heightnode _YourZoneName_ isUpper(true or false) _YourHeightOffset_` to add a BlockList to either the equip BlockLists or the build BlockLists.  
 You can remove it again with `/zone blocklist remove equip|build _YourBlockList_`.
 
 Now that you created a new BlockList you can add items to it by using `/zone blocklist additem equip|build _YourBlockList_ _YourItemID_`.  
