@@ -1,4 +1,4 @@
-BlockLists can be used **optionally** for limiting your zone in height.  
+HeightNodes can be used **optionally** for limiting your zone in height.  
 You can find the list of the commands [here](https://github.com/Game4Freak/AdvancedZones/wiki/Commands#zone-blocklist).
 
 HeightNodes are like normal nodes but with the diffrence that a zone can only have **2** of them.  
