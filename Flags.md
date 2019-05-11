@@ -52,3 +52,6 @@ No zombies
 
 ## infiniteGenerator
 Infinitely running generators
+
+## noPvP
+No damage from other players
