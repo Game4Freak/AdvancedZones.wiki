@@ -53,5 +53,8 @@ No zombies
 ## infiniteGenerator
 Infinitely running generators
 
+## noVehicleCarjack
+No carjacking of vehicles
+
 ## noPvP
-No damage from other players
+No damage on players from other players
