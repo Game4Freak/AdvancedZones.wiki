@@ -58,3 +58,24 @@ No carjacking of vehicles
 
 ## noPvP
 No damage on players from other players
+
+## noVehicleSiphoning
+No siphoning of vehicles
+
+## enterAddEffect
+Effect on entering the zone
+
+## leaveAddEffect
+Effect on leaving the zone
+
+## enterRemoveEffect
+Effect cleared on entering the zone
+
+## leaveRemoveEffect
+Effect cleared on leaving the zone
+
+## noAnimalDamage
+No damge to animals
+
+## noZombieDamage
+No damage to zombies
