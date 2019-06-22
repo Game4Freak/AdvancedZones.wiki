@@ -26,6 +26,8 @@ More information about groups can be found [here](https://github.com/Game4Freak/
 **Setting a heightNode on your zone:** `/zone add heightnode _YourZoneName_ isUpper(true or false) _HeightOffset_`  
 More information about heightNodes can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/HeightNodes) 
 
+**Adding a effect to your zone:** `/zone add effect _YourZoneName_ enter|leave add|remove _YourEffect_`
+
 ---
 
 ## /zone remove
@@ -50,6 +52,8 @@ More information about groups can be found [here](https://github.com/Game4Freak/
 
 **Removing a heightNode from your zone:** `/zone remove heightNode _YourZoneName_ isUpper(true or false)`
 More information about groups can be found [here](https://github.com/Game4Freak/AdvancedZones/wiki/HeightNodes)
+
+**Removing a effect from your zone:** `/zone remove effect _YourZoneName_ enter|leave add|remove _YourEffect_`
 
 ---
 
@@ -82,6 +86,8 @@ Parameters: `<zone|zones|nodes|flags|blocklists|groups|parameters|heightnodes> <
 **Listing all parameters of your zone:** `/zone list parameters _YourZoneName_`
 
 **Listing all heightNodes of your zone:** `/zone list heightNodes _YourZoneName`
+
+**Listing all effects of your zone:** `/zone list effects _YourZoneName_`
 
 ---
 
