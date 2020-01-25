@@ -1,4 +1,4 @@
-<img width="190" height="190" align="left" src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZones_Logo-1.png">
+<img width="190" height="190" align="left" src="https://i.imgur.com/OzzsJW8.png">
 
 ## **AdvancedZones**
 AdvancedZones is a advanced and more complex plugin than others. It gives you much more possibilities and freedom in doing what you want. You can create Zones in every possible shape and size. Each zone can be customized for itself.
@@ -41,7 +41,7 @@ The nodes are used to determine the shape of the zone.
 This means you can have a zone in every shape and size you want (even a unicorn).  
 Once 3 nodes are added the zone the plugin can identify a area and the zone is ready to be used.
 <p align="center">
-<img src="https://harbor.rocketmod.net/wp-content/uploads/AdvancedZone_Diagram_1.png">
+<img src="https://i.imgur.com/9x5dyuR.png">
 </p>
 
 ---
