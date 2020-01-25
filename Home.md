@@ -5,13 +5,13 @@ AdvancedZones is a advanced and more complex plugin than others. It gives you mu
 
 ---
 
-Wiki is matching the plugin version: 0.8.0.0
+Wiki is matching the plugin version: 1.0.0
 
 ---
 
 ## Getting started
 You can get the plugin here:
-[Rocketmod Harbor](https://harbor.rocketmod.net/plugins/advancedzones/)  
+[Release](https://github.com/Game4Freak/AdvancedZones/releases/tag/1.0.0)  
 Simply put the plugin into your **_YourServerName_\Rocket\Plugins** folder.  
 Now `start / restart` your server or use `/rocket reload`.  
 Once the plugin is loaded you can use `/zone help` to get a full list with all commands and parameters.  
